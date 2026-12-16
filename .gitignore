@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dev-dist/
+*.log
+.DS_Store
+
+# Copias de seguridad con datos reales del barco: NUNCA al repositorio
+copia-barco-*.json
